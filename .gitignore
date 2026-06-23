@@ -1,0 +1,10 @@
+.DS_Store
+__MACOSX/
+*.pyc
+__pycache__/
+tmp/
+*.pdf
+slide-*.jpg
+page-*.jpg
+thumbnails*.jpg
+
